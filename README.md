@@ -14,8 +14,7 @@ npm install
 npm start
 ```
 
-The server runs at **http://localhost:8080**. Open an endpoint below in your
-browser, or try a request such as:
+The server runs at **http://localhost:8080**. Try a request such as:
 
 ```text
 http://localhost:8080/api/painting/433
@@ -53,29 +52,27 @@ there are no matches.
 
 ## Try the assignment examples
 
-These requests target your local server. Run `npm start` before opening them.
+These requests target the deployed Vercel server. No local setup is needed.
 
 | Check | Request |
 | --- | --- |
-| Check | Request |
-| --- | --- |
-| All paintings | [`/api/paintings`](http://localhost:8080/api/paintings) |
-| Painting 433 | [`/api/painting/433`](http://localhost:8080/api/painting/433) |
-| Nonexistent painting ID | [`/api/painting/43374534856`](http://localhost:8080/api/painting/43374534856) |
-| Paintings in gallery 7 | [`/api/painting/gallery/7`](http://localhost:8080/api/painting/gallery/7) |
-| No paintings in this gallery | [`/api/painting/gallery/43374534856`](http://localhost:8080/api/painting/gallery/43374534856) |
-| Paintings by artist 106 | [`/api/painting/artist/106`](http://localhost:8080/api/painting/artist/106) |
-| No paintings for this artist | [`/api/painting/artist/43374534856`](http://localhost:8080/api/painting/artist/43374534856) |
-| Paintings from 1850 to 1900 | [`/api/painting/year/1850/1900`](http://localhost:8080/api/painting/year/1850/1900) |
-| No paintings in this year range | [`/api/painting/year/2200/2400`](http://localhost:8080/api/painting/year/2200/2400) |
-| Titles containing “self” | [`/api/painting/title/self`](http://localhost:8080/api/painting/title/self) |
-| Title search with no matches | [`/api/painting/title/dfjkghdfkgh`](http://localhost:8080/api/painting/title/dfjkghdfkgh) |
-| Paintings with the color “NAPA” | [`/api/painting/color/NAPA`](http://localhost:8080/api/painting/color/NAPA) |
-| Paintings with the color “coffee bean” | [`/api/painting/color/coffee%20bean`](http://localhost:8080/api/painting/color/coffee%20bean) |
-| Color search with no matches | [`/api/painting/color/kcvhvxchbkcj`](http://localhost:8080/api/painting/color/kcvhvxchbkcj) |
-| All artists | [`/api/artists`](http://localhost:8080/api/artists) |
-| Artists from the Netherlands | [`/api/artists/Netherlands`](http://localhost:8080/api/artists/Netherlands) |
-| Artist country search with no matches | [`/api/artists/sdfjjsdf`](http://localhost:8080/api/artists/sdfjjsdf) |
-| All galleries | [`/api/galleries`](http://localhost:8080/api/galleries) |
-| Galleries in France | [`/api/galleries/france`](http://localhost:8080/api/galleries/france) |
-| Gallery country search with no matches | [`/api/galleries/kcvhvxchbkcj`](http://localhost:8080/api/galleries/kcvhvxchbkcj) |
+| All paintings | [`/api/paintings`](https://comp-3612-assignment-3-node.vercel.app/api/paintings) |
+| Painting 433 | [`/api/painting/433`](https://comp-3612-assignment-3-node.vercel.app/api/painting/433) |
+| Nonexistent painting ID | [`/api/painting/43374534856`](https://comp-3612-assignment-3-node.vercel.app/api/painting/43374534856) |
+| Paintings in gallery 7 | [`/api/painting/gallery/7`](https://comp-3612-assignment-3-node.vercel.app/api/painting/gallery/7) |
+| No paintings in this gallery | [`/api/painting/gallery/43374534856`](https://comp-3612-assignment-3-node.vercel.app/api/painting/gallery/43374534856) |
+| Paintings by artist 106 | [`/api/painting/artist/106`](https://comp-3612-assignment-3-node.vercel.app/api/painting/artist/106) |
+| No paintings for this artist | [`/api/painting/artist/43374534856`](https://comp-3612-assignment-3-node.vercel.app/api/painting/artist/43374534856) |
+| Paintings from 1850 to 1900 | [`/api/painting/year/1850/1900`](https://comp-3612-assignment-3-node.vercel.app/api/painting/year/1850/1900) |
+| No paintings in this year range | [`/api/painting/year/2200/2400`](https://comp-3612-assignment-3-node.vercel.app/api/painting/year/2200/2400) |
+| Titles containing “self” | [`/api/painting/title/self`](https://comp-3612-assignment-3-node.vercel.app/api/painting/title/self) |
+| Title search with no matches | [`/api/painting/title/dfjkghdfkgh`](https://comp-3612-assignment-3-node.vercel.app/api/painting/title/dfjkghdfkgh) |
+| Paintings with the color “NAPA” | [`/api/painting/color/NAPA`](https://comp-3612-assignment-3-node.vercel.app/api/painting/color/NAPA) |
+| Paintings with the color “coffee bean” | [`/api/painting/color/coffee%20bean`](https://comp-3612-assignment-3-node.vercel.app/api/painting/color/coffee%20bean) |
+| Color search with no matches | [`/api/painting/color/kcvhvxchbkcj`](https://comp-3612-assignment-3-node.vercel.app/api/painting/color/kcvhvxchbkcj) |
+| All artists | [`/api/artists`](https://comp-3612-assignment-3-node.vercel.app/api/artists) |
+| Artists from the Netherlands | [`/api/artists/Netherlands`](https://comp-3612-assignment-3-node.vercel.app/api/artists/Netherlands) |
+| Artist country search with no matches | [`/api/artists/sdfjjsdf`](https://comp-3612-assignment-3-node.vercel.app/api/artists/sdfjjsdf) |
+| All galleries | [`/api/galleries`](https://comp-3612-assignment-3-node.vercel.app/api/galleries) |
+| Galleries in France | [`/api/galleries/france`](https://comp-3612-assignment-3-node.vercel.app/api/galleries/france) |
+| Gallery country search with no matches | [`/api/galleries/kcvhvxchbkcj`](https://comp-3612-assignment-3-node.vercel.app/api/galleries/kcvhvxchbkcj) |
